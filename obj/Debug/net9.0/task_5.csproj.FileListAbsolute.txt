@@ -1,0 +1,14 @@
+G:\Modules3KURS\laba5modules\bin\Debug\net9.0\task_5.exe
+G:\Modules3KURS\laba5modules\bin\Debug\net9.0\task_5.deps.json
+G:\Modules3KURS\laba5modules\bin\Debug\net9.0\task_5.runtimeconfig.json
+G:\Modules3KURS\laba5modules\bin\Debug\net9.0\task_5.dll
+G:\Modules3KURS\laba5modules\bin\Debug\net9.0\task_5.pdb
+G:\Modules3KURS\laba5modules\obj\Debug\net9.0\task_5.GeneratedMSBuildEditorConfig.editorconfig
+G:\Modules3KURS\laba5modules\obj\Debug\net9.0\task_5.AssemblyInfoInputs.cache
+G:\Modules3KURS\laba5modules\obj\Debug\net9.0\task_5.AssemblyInfo.cs
+G:\Modules3KURS\laba5modules\obj\Debug\net9.0\task_5.csproj.CoreCompileInputs.cache
+G:\Modules3KURS\laba5modules\obj\Debug\net9.0\task_5.dll
+G:\Modules3KURS\laba5modules\obj\Debug\net9.0\refint\task_5.dll
+G:\Modules3KURS\laba5modules\obj\Debug\net9.0\task_5.pdb
+G:\Modules3KURS\laba5modules\obj\Debug\net9.0\task_5.genruntimeconfig.cache
+G:\Modules3KURS\laba5modules\obj\Debug\net9.0\ref\task_5.dll
